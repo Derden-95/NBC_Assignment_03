@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Sparta\\NBC_Assignment_03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1E1650-4D91-433C-86D2-9A9EE50B2DA2}|NBC_Assignment_03\\NBC_Assignment_03.vcxproj|E:\\Sparta\\NBC_Assignment_03\\NBC_Assignment_03\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6F1E1650-4D91-433C-86D2-9A9EE50B2DA2}|NBC_Assignment_03\\NBC_Assignment_03.vcxproj|solutionrelative:NBC_Assignment_03\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F1E1650-4D91-433C-86D2-9A9EE50B2DA2}|NBC_Assignment_03\\NBC_Assignment_03.vcxproj|E:\\Sparta\\NBC_Assignment_03\\NBC_Assignment_03\\Inventory.tpp||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6F1E1650-4D91-433C-86D2-9A9EE50B2DA2}|NBC_Assignment_03\\NBC_Assignment_03.vcxproj|solutionrelative:NBC_Assignment_03\\Inventory.tpp||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "E:\\Sparta\\NBC_Assignment_03\\NBC_Assignment_03\\main.cpp",
+              "RelativeDocumentMoniker": "NBC_Assignment_03\\main.cpp",
+              "ToolTip": "E:\\Sparta\\NBC_Assignment_03\\NBC_Assignment_03\\main.cpp",
+              "RelativeToolTip": "NBC_Assignment_03\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-27T01:57:04.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Inventory.tpp",
+              "DocumentMoniker": "E:\\Sparta\\NBC_Assignment_03\\NBC_Assignment_03\\Inventory.tpp",
+              "RelativeDocumentMoniker": "NBC_Assignment_03\\Inventory.tpp",
+              "ToolTip": "E:\\Sparta\\NBC_Assignment_03\\NBC_Assignment_03\\Inventory.tpp",
+              "RelativeToolTip": "NBC_Assignment_03\\Inventory.tpp",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAG8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-27T03:01:56.5Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
